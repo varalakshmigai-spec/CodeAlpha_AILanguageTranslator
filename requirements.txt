@@ -1,0 +1,6 @@
+streamlit
+deep-translator
+langdetect
+gtts
+pypdf
+python-docx
