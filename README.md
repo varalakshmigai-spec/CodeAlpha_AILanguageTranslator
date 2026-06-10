@@ -48,9 +48,15 @@ A user-friendly AI-powered Language Translation Tool built using Streamlit and P
 
 Clone the repository:
 
+git clone https://github.com/varalakshmigai-spec/CodeAlpha_AILanguageTranslator.git
+
 Install dependencies:
 
+pip install -r requirements.txt
+
 Run the application:
+
+ streamlit run app.py
 
 ## Project Structure
 
